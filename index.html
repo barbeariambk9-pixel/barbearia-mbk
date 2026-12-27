@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MBK Barber and Kids - Leal do Vale</title>
+<meta name="claude:search" content="Site da barbearia MBK Barber and Kids, em Tremembé-SP. Mostra serviços para adultos e crianças, avaliações e endereço, e monta o pedido de horário. Visual escuro, animado na rolagem.">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;900&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e1424;--bg2:#172039;--fg:#f3f0ea;--mut:#aab1c6;--a:#e5383b;--b:#2f5bea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root.kids{--bg:#1b1650;--bg2:#2a2375;--a:#ffc53d;--b:#27c4b0}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 Figtree,system-ui,sans-serif;transition:background .5s;overflow-x:clip}
+h1,h2,h3,.big{font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:900;line-height:.95}
+h1{font-size:clamp(3.4rem,11vw,9rem)}h2{font-size:clamp(2.6rem,6vw,5rem);margin-bottom:28px}
+section{padding:96px max(20px,calc(50% - 560px))}
+a{color:inherit}
+.btn{display:inline-block;background:var(--a);color:#0e1424;font:600 1rem Figtree,sans-serif;border:0;border-radius:99px;padding:14px 26px;cursor:pointer;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:var(--bg)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header .big{font-size:1.7rem}header .btn{padding:9px 18px}
+#bar{position:absolute;left:0;bottom:0;height:5px;width:0;background:repeating-linear-gradient(45deg,var(--a) 0 10px,var(--fg) 10px 20px,var(--b) 20px 30px)}
+.hero{position:relative;min-height:88vh;padding-bottom:260px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;overflow:hidden}
+.hero>:not(canvas){position:relative;z-index:1}
+canvas{position:absolute;left:0;bottom:0;width:100%;height:250px;touch-action:pan-y;cursor:crosshair}
+.hero p{max-width:46ch;color:var(--mut)}
+.switch{display:inline-flex;background:var(--bg2);border-radius:99px;padding:5px;margin-bottom:24px}
+.switch button,.chip{font:600 1rem Figtree,sans-serif;color:var(--fg);cursor:pointer}
+.switch button{background:none;border:0;border-radius:99px;padding:10px 26px}
+.switch [aria-pressed=true]{background:var(--fg);color:#0e1424}
+.tape{background:var(--a);color:#0e1424;overflow:hidden;white-space:nowrap;transform:rotate(-2deg) scale(1.03);padding:14px 0;font-size:2.4rem}
+#chips{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}
+.chip{background:none;border:2px solid var(--bg2);border-radius:14px;padding:18px 22px;transition:.25s}
+.chip:hover{border-color:var(--b);transform:rotate(-2deg)}
+.chip[aria-pressed=true]{background:var(--b);border-color:var(--b);color:#fff}
+.order{background:var(--bg2);padding:24px;border-radius:24px;max-width:640px}
+.order input{width:100%;background:var(--bg);color:var(--fg);border:0;border-radius:10px;padding:13px;font:inherit;margin:12px 0}
+#msg{color:var(--mut);min-height:3em}
+.ritual{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.stick{position:sticky;top:120px;height:60vh;display:grid;place-items:center}
+.pole{width:110px;height:100%;border-radius:60px;border:10px solid var(--fg);background:repeating-linear-gradient(35deg,var(--a) 0 28px,var(--fg) 28px 56px,var(--b) 56px 84px,var(--fg) 84px 112px);box-shadow:0 0 90px -10px var(--b)}
+.step{min-height:55vh;display:flex;flex-direction:column;justify-content:center;opacity:.22;transition:.5s;transform:translateX(30px)}
+.step.on{opacity:1;transform:none}.step h3{font-size:3rem}.step p{color:var(--mut)}
+.owner{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:48px;align-items:center}
+.photo{aspect-ratio:4/5;border-radius:200px 200px 20px 20px;background:linear-gradient(160deg,var(--b),var(--bg2));display:grid;place-items:center;font-size:12rem;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.score{font-size:clamp(7rem,22vw,16rem);color:var(--a)}
+blockquote{font:600 clamp(1.4rem,3vw,2.2rem)/1.3 Figtree,sans-serif;max-width:26ch;margin:56px 0}
+blockquote:nth-of-type(even){margin-left:auto;text-align:right}
+.rv{opacity:0;transform:translateY(60px);clip-path:inset(0 0 100% 0);transition:1s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none;clip-path:inset(-20%)}
+footer{padding:32px 20px;text-align:center;color:var(--mut)}
+@media(max-width:720px){.ritual{grid-template-columns:56px 1fr;gap:20px}.pole{width:42px;border-width:4px}.owner{grid-template-columns:1fr}section{padding-top:70px;padding-bottom:70px}.hero{padding-bottom:270px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none;clip-path:none}}
+</style>
+</head>
+<body>
+<header><span class="big">MBK</span><a class="btn" href="#agendar">Agendar</a><div id="bar"></div></header>
+<main>
+<section class="hero">
+<h1>Barber<br>and Kids</h1>
+<p>Corte, barba e navalha para os grandes. Cadeira e paciência para os pequenos. No Jardim Bom Jesus, em Tremembé.</p>
+<a class="btn" href="#agendar">Escolher meu serviço</a>
+<p><b>★★★★★ 5,0</b> em 23 avaliações no Google. Passe o dedo ou o mouse no cabelo abaixo para aparar.</p>
+<canvas id="hair" aria-hidden="true"></canvas>
+</section>
+<div class="tape big" aria-hidden="true"><div id="tape"></div></div>
+
+<section id="agendar">
+<h2 class="rv">Quem vai pra cadeira?</h2>
+<div class="switch"><button aria-pressed="true" data-k="0">Adulto</button><button aria-pressed="false" data-k="1">Criança</button></div>
+<div id="chips" class="rv"></div>
+<div class="order rv">
+<p id="msg" aria-live="polite"></p>
+<input id="nome" placeholder="Seu nome" aria-label="Seu nome">
+<input id="quando" placeholder="Dia e horário que você prefere" aria-label="Dia e horário">
+<button class="btn" id="send"></button>
+</div>
+</section>
+
+<section class="ritual">
+<div class="stick"><div class="pole" id="pole"></div></div>
+<div>
+<div class="step"><h3>Você conta como quer</h3><p>Mostre uma foto, explique do seu jeito ou peça uma sugestão.</p></div>
+<div class="step"><h3>Tesoura ou navalha</h3><p>A técnica segue o seu cabelo e o estilo que você quer levar.</p></div>
+<div class="step"><h3>Barba alinhada</h3><p>Aparada ou na navalha, com o contorno desenhado para o seu rosto.</p></div>
+<div class="step"><h3>Hora do espelho</h3><p>Você confere cada detalhe antes de levantar.</p></div>
+</div>
+</section>
+
+<section class="owner">
+<div class="photo big rv" id="foto">T</div>
+<div class="rv"><h2>Thiago, o dono da casa</h2><p>É ele quem está à frente da MBK Leal do Vale, uma barbearia pensada para pai e filho saírem de corte novo na mesma visita.</p></div>
+</section>
+
+<section>
+<div class="score big rv" id="score">5,0</div>
+<h2 class="rv">Quem sentou, recomenda</h2>
+<blockquote class="rv">“Excelente profissionais, ótimo atendimento e disponibilidade de horários”</blockquote>
+<blockquote class="rv">“Parabéns a toda a equipe especialmente ao Lucas, excelente profissional!”</blockquote>
+<blockquote class="rv">“Excelente atendimento, ótimo ambiente!”</blockquote>
+</section>
+
+<section style="background:var(--bg2)">
+<h2 class="rv">Chega mais</h2>
+<p class="rv">R. Souza Ribeiro, Jardim Bom Jesus<br>Tremembé - SP, 12120-000<br>Domingo abre às 9h. Confira os outros dias no Google.</p><br>
+<a class="btn maps" target="_blank" rel="noopener">Ver rota no mapa</a>
+</section>
+</main>
+<footer>MBK Barber and Kids - Leal do Vale</footer>
+<script>
+// PREENCHA AQUI: número com 55 + DDD, e o arquivo da foto do Thiago
+const CONFIG={whatsapp:"",fotoThiago:""};
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const maps="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("MBK Barber and Kids Leal do Vale Tremembé");
+$$('.maps').forEach(a=>a.href=maps);
+if(CONFIG.fotoThiago)$('#foto').innerHTML='<img alt="Thiago" src="'+CONFIG.fotoThiago+'">';
+const menu=[["Corte de cabelo","Corte com tesoura","Corte com navalha","Barba","Barba com navalha","Aparar a barba","Coloração","Alisamento"],["Corte infantil","Corte infantil com tesoura"]];
+let kid=0,sel=new Set;
+function msg(){const n=$('#nome').value.trim(),q=$('#quando').value.trim();return "Olá! "+(n?"Sou "+n+". ":"")+"Quero agendar: "+([...sel].join(", ")||"(escolha um serviço)")+(q?". Preferência: "+q:"")+"."}
+function draw(){$('#msg').textContent=msg()}
+function chips(){$('#chips').innerHTML="";menu[kid].forEach(s=>{const b=document.createElement('button');b.className='chip';b.textContent=s;b.setAttribute('aria-pressed',sel.has(s));b.onclick=()=>{sel.has(s)?sel.delete(s):sel.add(s);b.setAttribute('aria-pressed',sel.has(s));draw()};$('#chips').append(b)});draw()}
+$$('.switch button').forEach(b=>b.onclick=()=>{kid=+b.dataset.k;sel.clear();document.documentElement.classList.toggle('kids',!!kid);$$('.switch button').forEach(x=>x.setAttribute('aria-pressed',x===b));chips();grow()});
+$('#nome').oninput=$('#quando').oninput=draw;
+const send=$('#send');send.textContent=CONFIG.whatsapp?"Pedir horário no WhatsApp":"Copiar pedido e abrir no Google";
+send.onclick=()=>{if(!sel.size){$('#msg').textContent="Toque em pelo menos um serviço acima.";return}
+if(CONFIG.whatsapp)window.open("https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(msg()),"_blank");
+else{navigator.clipboard?.writeText(msg()).catch(()=>{});window.open(maps,"_blank")}};
+chips();
+$('#tape').textContent="Corte na tesoura ✂ Barba na navalha ✂ Corte infantil ✂ Coloração ✂ Alisamento ✂ ".repeat(4);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.01,rootMargin:"0px 0px -8% 0px"});
+$$('.rv').forEach(e=>io.observe(e));
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function scroll(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;$('#bar').style.width=y/h*100+"%";
+if(!still){$('#tape').style.transform=`translateX(${-y*.4%900}px)`;$('#pole').style.backgroundPositionY=y*.6+"px"}
+$$('.step').forEach(s=>{const r=s.getBoundingClientRect();s.classList.toggle('on',r.top<innerHeight*.6&&r.bottom>innerHeight*.4)})}
+addEventListener('scroll',scroll,{passive:true});scroll();
+const c=$('#hair'),g=c.getContext('2d');let hairs=[];
+function paint(){g.clearRect(0,0,c.width,c.height);const col=getComputedStyle(document.documentElement);g.lineWidth=2;
+hairs.forEach((p,i)=>{g.strokeStyle=i%9?'#5d6890':col.getPropertyValue('--a');g.beginPath();g.moveTo(p.x,250);g.quadraticCurveTo(p.x+p.b,250-p.h/2,p.x+p.b/3,250-p.h);g.stroke()})}
+function grow(){c.width=c.clientWidth;c.height=250;hairs=[];for(let x=0;x<c.width;x+=4)hairs.push({x,h:90+Math.random()*140,b:Math.random()*30-15});paint()}
+c.onpointermove=c.onpointerdown=e=>{const r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;hairs.forEach(p=>{if(Math.abs(p.x-x)<28)p.h=Math.min(p.h,Math.max(14,250-y))});paint()};
+let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;grow()}});grow();
+</script>
+</body>
+</html>
